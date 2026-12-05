@@ -1,7 +1,7 @@
 <p align="center">
   <img src="assets/face-aging-banner.png" alt="Face Aging Prediction using Stable Diffusion XL" width="100%">
 </p>
-# Face Aging Prediction using Stable Diffusion XL
+## Face Aging Prediction using Stable Diffusion XL
 
 An AI-powered face aging application that uses a pretrained Stable Diffusion XL model to generate age-progressed versions of a facial image.
 
@@ -41,6 +41,14 @@ The implementation is developed and executed in **Google Colab**, with GPU accel
 - **Negative Prompting:** Helps discourage unwanted visual characteristics such as cartoon-like appearances, blurry images, and distorted faces.
 - **GPU Acceleration:** Supports GPU execution through Google Colab.
 - **Pretrained Model:** Uses Stable Diffusion XL without additional model training.
+
+## Project Results
+
+The following image shows the age progression results generated using Stable Diffusion XL.
+
+<p align="center">
+  <img src="assets/age-progression-results.png" alt="Face Aging Prediction Results - Original, Age 25, Age 45 and Age 65" width="100%">
+</p>
 
 ## Technologies Used
 

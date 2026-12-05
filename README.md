@@ -1,6 +1,7 @@
 <p align="center">
   <img src="assets/face-aging-banner.png" alt="Face Aging Prediction using Stable Diffusion XL" width="100%">
 </p>
+
 ## Face Aging Prediction using Stable Diffusion XL
 
 An AI-powered face aging application that uses a pretrained Stable Diffusion XL model to generate age-progressed versions of a facial image.

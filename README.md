@@ -135,17 +135,24 @@ These settings guide the image generation process and may be adjusted for experi
 
 ## Project Structure
 
-The current public repository contains the Google Colab notebook.
+The repository contains the Google Colab notebook, project images, and Python dependency list.
 
 ```text
 Face-Aging-Prediction-SDXL/
 │
-├── Face Aging Prediction Notebook.ipynb
+├── assets/
+│   ├── face-aging-banner.png
+│   └── age-progression-results.png
 │
+├── Face Aging Prediction Notebook.ipynb
+├── requirements.txt
 └── README.md
 ```
 
-The notebook contains the implementation and execution workflow.
+- `assets/` – Contains the project banner and generated age progression results.
+- `Face Aging Prediction Notebook.ipynb` – Contains the implementation and execution workflow.
+- `requirements.txt` – Lists the Python dependencies required by the project.
+- `README.md` – Project documentation.
 
 ## Getting Started
 
@@ -156,6 +163,16 @@ The notebook contains the implementation and execution workflow.
 - Internet connection to download the pretrained model.
 - A facial image for experimentation.
 - GPU runtime recommended for faster generation.
+
+### Install Dependencies
+
+To install the required Python packages, download or clone the repository and run:
+
+```bash
+pip install -r requirements.txt
+```
+
+**Note:** If you are using Google Colab, execute the notebook's setup cells to install any required packages. The notebook may already contain its own installation commands.
 
 ### Run Using Google Colab
 
